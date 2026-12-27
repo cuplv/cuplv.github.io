@@ -1,0 +1,81 @@
+# One entry per venue and year. "journal" makes the BibTeX entry an @article.
+sas26:
+  short: SAS 2026
+  name: International Static Analysis Symposium
+  date: 2026-10
+  location: Oakland, California, USA
+  url: https://conf.researchr.org/home/splash-issta-2026/sas-2026
+perr26:
+  short: PERR 2026
+  name: Workshop on Program Equivalence and Relational Reasoning
+  date: 2026-07
+  location: Lisbon, Portugal
+  url: https://perr-workshop.github.io/2026/
+soap26:
+  short: SOAP 2026
+  name: ACM SIGPLAN Workshop on the State of the Art in Program Analysis
+  date: 2026-06
+  location: Boulder, Colorado, USA
+  url: https://pldi26.sigplan.org/home/SOAP-2026
+oopsla26r1:
+  short: OOPSLA 2026
+  name: Object-Oriented Programming, Systems, Languages and Applications
+  journal: Proceedings of the ACM on Programming Languages
+  volume: 10
+  number: OOPSLA1
+  date: 2026-04
+  location: Oakland, California, USA
+  url: https://2026.splashcon.org/
+pepm26:
+  short: PEPM 2026
+  name: ACM SIGPLAN Workshop on Partial Evaluation and Program Manipulation
+  date: 2026-01
+  location: Rennes, France
+  url: https://popl26.sigplan.org/home/pepm-2026
+ecoop25:
+  short: ECOOP 2025
+  name: European Conference on Object-Oriented Programming
+  date: 2025-07
+  location: Bergen, Norway
+  url: https://2025.ecoop.org/
+oopsla25r1:
+  short: OOPSLA 2025
+  name: Object-Oriented Programming, Systems, Languages and Applications
+  journal: Proceedings of the ACM on Programming Languages
+  volume: 9
+  number: OOPSLA1
+  date: 2025-04
+  location: Singapore
+  url: https://2025.splashcon.org/track/splash-2025-oopsla
+toplas:
+  short: TOPLAS 2024
+  name: ACM Transactions on Programming Languages and Systems
+  journal: ACM Transactions on Programming Languages and Systems
+  volume: 46
+  number: 1
+  date: 2024-01
+oopsla23r2:
+  short: OOPSLA 2023
+  name: Object-Oriented Programming, Systems, Languages and Applications
+  journal: Proceedings of the ACM on Programming Languages
+  volume: 7
+  number: OOPSLA2
+  date: 2023-10
+  location: Cascais, Portugal
+  url: http://2023.splashcon.org/
+pldi22:
+  short: PLDI 2022
+  name: ACM SIGPLAN Conference on Programming Language Design and Implementation
+  date: 2022-06
+  location: San Diego, California, USA
+  url: https://pldi22.sigplan.org/
+cav21:
+  short: CAV 2021
+  name: International Conference on Computer Aided Verification
+  date: 2021-07
+  location: Virtual
+cav20:
+  short: CAV 2020
+  name: International Conference on Computer Aided Verification
+  date: 2020-07
+  location: Virtual

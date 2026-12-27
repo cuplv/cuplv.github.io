@@ -1,0 +1,6 @@
+# News that is not a paper. Papers with an "announced" date appear by themselves.
+# "text" is Markdown.
+- date: 2023-07-01
+  text: Two papers with CUPLV authors accepted to OOPSLA 2023.
+- date: 2021-10-13
+  text: Tianhan Lu wins the Radhia Cousot Young Researcher Best Paper Award at SAS 2021.

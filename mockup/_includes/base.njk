@@ -1,0 +1,40 @@
+{%- set root = "../" if "/papers/" in page.url else "" -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>{% if title %}{{ title }} | CUPLV{% else %}CUPLV: Programming Languages and Verification at CU Boulder{% endif %}</title>
+  <link rel="icon" href="{{ root }}assets/logo/peaks.png">
+  <link rel="stylesheet" href="{{ root }}assets/site.css">
+  {%- if 'class="katex' in content %}
+  <link rel="stylesheet" href="{{ root }}assets/katex/katex.min.css">
+  {%- endif %}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="page">
+    <header class="rail">
+      <a class="mark" href="{{ root }}index.html"><img src="{{ root }}assets/logo/peaks.png" alt="CUPLV home" width="480" height="273"></a>
+      <nav aria-label="Main">
+        <a href="{{ root }}index.html#research">Research</a>
+        <a href="https://plv.colorado.edu/papers.html">Papers</a>
+        <a href="{{ root }}index.html#people">People</a>
+        <a href="https://plv.colorado.edu/news.html">News</a>
+        <a href="https://plv.colorado.edu/projects.html">Projects</a>
+        <a href="https://plv.colorado.edu/visiting.html">Visiting</a>
+        <a href="{{ root }}index.html#join">Join us</a>
+        <a href="https://github.com/cuplv">GitHub</a>
+      </nav>
+    </header>
+    <main id="main">
+      {{ content | safe }}
+    </main>
+  </div>
+  <footer>
+    <img src="{{ root }}assets/logo/cuplv.png" alt="CUPLV, Programming Languages and Verification, University of Colorado Boulder" width="1400" height="367">
+    <p>Design mockup. The mission and research themes are draft wording.</p>
+  </footer>
+</body>
+</html>

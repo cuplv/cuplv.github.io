@@ -1,0 +1,16 @@
+---
+layout: base.njk
+---
+{%- from "links.njk" import links -%}
+{%- set v = venues[venue] -%}
+<article class="paper-page">
+  <h1>{{ title }}</h1>
+  <p class="authors">{{ authors | authorLinks(people) | safe }}</p>
+  <p>{% if v.url %}<a href="{{ v.url }}">{{ v.short }}</a>{% else %}{{ v.short }}{% endif %}, {{ v.name }}{% if v.location %}, {{ v.location }}{% endif %}</p>
+  {{ links({ pdf: pdf, arxiv: arxiv, doi: doi, code: code }) }}
+  {% if figure %}<img class="figure" src="../assets/figures/{{ figure }}" alt="{{ figureAlt }}">{% endif %}
+  {% if content | trim %}<h2>Abstract</h2>
+  <div class="prose">{{ content | safe }}</div>{% endif %}
+  <h2>Cite</h2>
+  <pre tabindex="0"><code>{{ { venues: venues, venue: venue, authors: authors, title: title, pages: pages, doi: doi } | bibtex(page.fileSlug) }}</code></pre>
+</article>

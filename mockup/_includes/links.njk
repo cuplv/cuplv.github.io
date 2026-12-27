@@ -1,0 +1,8 @@
+{%- macro links(p) -%}
+<ul class="links">
+  {%- if p.pdf %}<li><a href="{{ p.pdf }}">PDF</a></li>{% endif %}
+  {%- if p.arxiv %}<li><a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv</a></li>{% endif %}
+  {%- if p.doi %}<li><a href="https://doi.org/{{ p.doi }}">DOI</a></li>{% endif %}
+  {%- if p.code %}<li><a href="{{ p.code }}">Code</a></li>{% endif %}
+</ul>
+{%- endmacro -%}

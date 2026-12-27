@@ -1,0 +1,91 @@
+---
+layout: base.njk
+permalink: index.html
+---
+{%- from "links.njk" import links -%}
+<div class="intro">
+  <h1>CU<b>PLV</b> <span>Programming Languages and Verification at the University of Colorado Boulder</span></h1>
+  <p>We build the theory and tools that make software <b>trustworthy</b>, from <b>program analysis</b> in the editor to <b>verified systems</b> in the world.</p>
+</div>
+
+<section id="research" aria-labelledby="h-research">
+  <h2 id="h-research">Research</h2>
+  <div class="themes">
+    {%- for t in themes %}
+    <div class="theme">
+      <img src="assets/figures/{{ t.figure }}" alt="{{ t.figureAlt }}">
+      <h3>{{ t.name }}</h3>
+      <p>{{ t.text }}</p>
+      <ul>
+        {%- for p in (collections.papers | withTheme(t.id)).slice(0, 3) %}
+        <li><a href="papers/{{ p.fileSlug }}.html">{{ p.data.shortTitle or p.data.title }}</a> <span>{{ venues[p.data.venue].short }}</span></li>
+        {%- endfor %}
+      </ul>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<div class="columns">
+  <section aria-labelledby="h-papers">
+    <h2 id="h-papers">Recent publications <a class="more" href="https://plv.colorado.edu/papers.html">All papers</a></h2>
+    <ol class="papers">
+      {%- for p in collections.papers.slice(0, 8) %}
+      {%- set v = venues[p.data.venue] %}
+      <li>
+        {%- if p.data.figure %}
+        <img class="thumb" src="assets/figures/{{ p.data.figure }}" alt="">
+        {%- else %}
+        <div class="thumb tile" aria-hidden="true">{{ v.short }}</div>
+        {%- endif %}
+        <div>
+          <h3><a href="papers/{{ p.fileSlug }}.html">{{ p.data.title }}</a></h3>
+          <p class="authors">{{ p.data.authors | authorLinks(people) | safe }}</p>
+          <p class="venue">{{ v.short }}{% if v.location %}, {{ v.location }}{% endif %}</p>
+          {{ links(p.data) }}
+        </div>
+      </li>
+      {%- endfor %}
+    </ol>
+  </section>
+
+  <div>
+    <section aria-labelledby="h-updates">
+      <h2 id="h-updates">Updates</h2>
+      <ul class="updates">
+        {%- for p in (collections.papers | announced).slice(0, 6) %}
+        <li><time datetime="{{ p.data.announced | isoDay }}">{{ p.data.announced | monthYear }}</time> <a href="papers/{{ p.fileSlug }}.html">Paper by {{ p.data.authors | shortAuthors }}</a> accepted to {{ venues[p.data.venue].short }}.</li>
+        {%- endfor %}
+        {%- for n in news %}
+        <li><time datetime="{{ n.date | isoDay }}">{{ n.date | monthYear }}</time> {{ n.text | inlineMarkdown | safe }}</li>
+        {%- endfor %}
+      </ul>
+    </section>
+    <section id="join" class="join" aria-labelledby="h-join">
+      <h2 id="h-join">Join us</h2>
+      <p>We are looking for strong PhD students in programming languages and verification.</p>
+      <p><a href="https://www.colorado.edu/cs/apply/graduate-admissions">Apply to the PhD program</a></p>
+    </section>
+  </div>
+</div>
+
+<section id="people" aria-labelledby="h-people">
+  <h2 id="h-people">People <a class="more" href="https://plv.colorado.edu/people.html">Alumni</a></h2>
+  <div class="groups">
+  {%- for group in ["Faculty", "PhD students", "Postdocs", "MS students", "Undergraduates"] %}
+  <div class="group">
+    <h3>{{ group }}</h3>
+    <ul class="faces">
+      {%- for p in people | inGroup(group) %}
+      <li>
+        {%- if p.url %}<a href="{{ p.url }}">{% else %}<div>{% endif %}
+          {%- if p.photo %}<img src="assets/people/{{ p.photo }}" alt="" loading="lazy">{% else %}<span class="initials" aria-hidden="true">{{ p.name | initials }}</span>{% endif %}
+          <span>{{ p.name }}</span>
+        {%- if p.url %}</a>{% else %}</div>{% endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+  {%- endfor %}
+  </div>
+</section>

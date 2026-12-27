@@ -1,0 +1,84 @@
+# Everyone on the site. "url" and "photo" are optional; no photo shows initials.
+- name: Bor-Yuh Evan Chang
+  group: Faculty
+  url: https://home.cs.colorado.edu/~bec/
+  photo: chang.webp
+- name: Danny Dig
+  group: Faculty
+  url: https://danny.cs.colorado.edu/
+- name: Dirk Grunwald
+  group: Faculty
+  photo: grunwald.webp
+- name: Gowtham Kaki
+  group: Faculty
+  url: https://gowthamk.github.io/
+- name: Sriram Sankaranarayanan
+  group: Faculty
+  url: https://home.cs.colorado.edu/~srirams/
+  photo: sankaranarayanan.webp
+- name: Fabio Somenzi
+  group: Faculty
+  url: http://vlsi.colorado.edu/~fabio/
+  photo: somenzi.webp
+- name: Ashutosh Trivedi
+  group: Faculty
+  url: https://home.cs.colorado.edu/~astr3586/
+  photo: ashutosh.webp
+- name: Majid Zamani
+  group: Faculty
+  url: https://sites.google.com/site/zamani1362/home
+  photo: mzamani.webp
+- name: Vishnu Murali
+  group: Postdocs
+- name: Dakota Bryan
+  group: PhD students
+  url: https://www.dakota.quest/
+- name: Christian Fontenot
+  group: PhD students
+  url: https://chfont.github.io
+  photo: cfontenot.webp
+- name: Kunha Kim
+  group: PhD students
+- name: Cade Lueker
+  group: PhD students
+  url: https://cademichael.github.io/
+- name: Kirby Linvill
+  group: PhD students
+  url: https://kirby.linvill.net
+  photo: klinvill.webp
+- name: Chandra Kanth Nagesh
+  group: PhD students
+  url: https://ck090.github.io/
+  photo: cknagesh.webp
+- name: Manasvi Parikh
+  group: PhD students
+- name: Prasanth Prahladan
+  group: PhD students
+- name: Rameez Wajid
+  group: PhD students
+  url: https://rameezw.github.io/
+  photo: rwajid.webp
+- name: John Rizkalla
+  group: PhD students
+  url: https://johnrizkalla.com
+- name: Nagarajan Shanmuganathan
+  group: MS students
+- name: Andrew Fox
+  group: Undergraduates
+  photo: AFox.webp
+- name: Sydney Keenan
+  group: Undergraduates
+- name: Sergio Mover
+  group: Alumni
+  url: http://www.sergiomover.eu/
+- name: Nicholas V. Lewchenko
+  group: Alumni
+  url: https://www.octalsrc.org/research
+- name: Shawn Meier
+  group: Alumni
+  url: http://plv.colorado.edu/shawn/
+- name: Mateo Perez
+  group: Alumni
+- name: Benno Stein
+  group: Alumni
+  url: http://plv.colorado.edu/benno
