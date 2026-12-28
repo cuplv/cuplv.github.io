@@ -5,7 +5,7 @@ authors:
   - Gowtham Kaki
   - Bor-Yuh Evan Chang
 venue: oopsla25r1
-theme: distributed
+theme: secure
 pages: "1604-1631"
 doi: 10.1145/3720502
 announced: 2024-12-18

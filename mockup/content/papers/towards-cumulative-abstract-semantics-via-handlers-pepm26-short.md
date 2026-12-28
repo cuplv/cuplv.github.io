@@ -5,6 +5,7 @@ authors:
   - Andrew Fox
   - Bor-Yuh Evan Chang
 venue: pepm26
+html: https://popl26.sigplan.org/details/pepm-2026-papers/11/Towards-Cumulative-Abstract-Semantics-via-Handlers-Short-Paper-
 theme: analysis
 pages: "5 pages"
 arxiv: "2512.10861"

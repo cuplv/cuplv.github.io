@@ -17,20 +17,24 @@ Create `content/papers/<key>.md`. The file name becomes the URL and the BibTeX k
       - Kunha Kim
       - Bor-Yuh Evan Chang
     venue: soap26            # an entry in _data/venues.yaml
-    theme: logic             # an id in _data/themes.yaml
-    announced: 2026-04-15    # optional, adds a line to Updates
-    pages: "8-14"            # this and everything below is optional
-    doi: 10.1145/3814987.3814991
+    theme: logic             # optional from here down: an id in _data/themes.yaml
+    announced: 2026-04-15    # adds it to the news box and News
+    pages: "8-14"
+    doi: 10.1145/3814987.3814991  # the HTML button leads here
+    html: https://...        # the publisher's page, if there is no DOI
     arxiv: "2512.10861"
     pdf: https://...
     code: https://...
+    note: Distinguished paper award
+    links:                   # anything else, such as slides
+      - { name: Slides, url: https://... }
     figure: soap26.webp      # a file in assets/figures/
     figureAlt: "What the figure shows"
     ---
     The abstract, in Markdown. Math like $\alpha(S) \sqsubseteq a$ and code blocks work.
 
-That one file updates the research theme, Recent publications, Updates, the paper's page and its BibTeX.
-A new venue also needs an entry in `_data/venues.yaml`. Outside coauthors need no entry anywhere.
+That one file updates the research theme, Recent publications, News, Papers, the paper's page and its BibTeX.
+A new venue also needs an entry in `_data/venues.yaml`. Outside coauthors need no entry; to link one's homepage, add it to `_data/collaborators.yaml`.
 The build stops with a message if a venue, theme or figure is misspelled.
 
 ## Change something else
@@ -38,7 +42,11 @@ The build stops with a message if a venue, theme or figure is misspelled.
 | What | Where |
 |---|---|
 | People and photos | `_data/people.yaml`, `assets/people/` |
-| News that is not a paper | `_data/news.yaml` |
+| News that is not a paper | `_data/news.yaml` (`home: true` also shows it on the home page) |
+| Alumni | change the person's `group` in `_data/people.yaml`, e.g. to `PhD alumni` |
+| Projects | `_data/projects.yaml` |
+| Visiting | `content/visiting.md` |
+| Menu | `_includes/base.njk` |
 | Research themes | `_data/themes.yaml` |
 | Mission, page layout | `content/index.njk` |
 | Colors, type | `assets/site.css` |

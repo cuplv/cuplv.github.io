@@ -1,0 +1,29 @@
+---
+title: Papers
+layout: base.njk
+permalink: papers.html
+---
+{%- from "links.njk" import links -%}
+{%- set years = collections.papers | byYear(venues) -%}
+<article class="page-body">
+  <h1>Papers</h1>
+  <p class="jump">{% for year, papers in years %}<a target="_self" href="#y{{ year }}">{{ year }}</a> {% endfor %}</p>
+  {%- for year, papers in years %}
+  <section id="y{{ year }}">
+    <h2>{{ year }}</h2>
+    <ol class="list">
+      {%- for p in papers %}
+      {%- set v = venues[p.data.venue] %}
+      <li>
+        <h3><a href="papers/{{ p.fileSlug }}.html">{{ p.data.title }}</a></h3>
+        <p class="authors">{{ p.data.authors | authorLinks(people, collaborators) | safe }}</p>
+        <p class="venue">{{ v.short }}{% if v.name and v.name != v.short %}, {{ v.name }}{% endif %}</p>
+        {%- if p.data.note %}<p class="note">{{ p.data.note | inlineMarkdown | safe }}</p>{% endif %}
+        {{ links(p.data, p.fileSlug, p.content, p.data | bibtex(p.fileSlug)) }}
+      </li>
+      {%- endfor %}
+    </ol>
+  </section>
+  {%- endfor %}
+</article>
+<script type="module" src="assets/papers.js"></script>

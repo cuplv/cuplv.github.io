@@ -1,8 +1,24 @@
-{%- macro links(p) -%}
+{#- In a list of papers, pass the paper's key, abstract and BibTeX to also get buttons that open them (assets/papers.js). -#}
+{%- macro links(p, key, abstract="", bib="") -%}
+{#- HTML is the paper's page at the publisher: "html" if given, else where the DOI leads. #}
+{%- set html = p.html or ("https://doi.org/" + p.doi if p.doi) %}
 <ul class="links">
+  {%- if html %}<li><a href="{{ html }}">HTML</a></li>{% endif %}
   {%- if p.pdf %}<li><a href="{{ p.pdf }}">PDF</a></li>{% endif %}
   {%- if p.arxiv %}<li><a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv</a></li>{% endif %}
-  {%- if p.doi %}<li><a href="https://doi.org/{{ p.doi }}">DOI</a></li>{% endif %}
   {%- if p.code %}<li><a href="{{ p.code }}">Code</a></li>{% endif %}
+  {%- for l in p.links %}<li><a href="{{ l.url }}">{{ l.name }}</a></li>{% endfor %}
+  {%- if abstract | trim %}<li><button type="button" aria-expanded="false" aria-controls="abstract-{{ key }}">Abstract</button></li>{% endif %}
+  {%- if bib %}<li><button type="button" aria-expanded="false" aria-controls="bibtex-{{ key }}">BibTeX</button></li>{% endif %}
 </ul>
+{%- if abstract | trim %}
+<div class="panel prose" id="abstract-{{ key }}" hidden>{{ abstract | safe }}</div>
+{%- endif %}
+{%- if bib %}
+<div class="panel" id="bibtex-{{ key }}" hidden>{{ cite(bib) }}</div>
+{%- endif %}
+{%- endmacro -%}
+
+{%- macro cite(bib) -%}
+<div class="cite"><button type="button" data-copy aria-live="polite">Copy</button><pre tabindex="0"><code>{{ bib }}</code></pre></div>
 {%- endmacro -%}

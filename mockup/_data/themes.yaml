@@ -1,21 +1,21 @@
 # DRAFT names and wording, for faculty to correct. A paper picks one with "theme: <id>".
 - id: analysis
   name: Static analysis
-  text: Abstract interpreters that are precise, modular, and fast enough to use while you edit.
+  text: We build precise, modular program analyses that keep up with code as it is edited and explain what changed between versions.
   figure: toplas24.webp
   figureAlt: Procedure summaries linked by dependency edges after a program edit
 - id: logic
-  name: Program logics and automated reasoning
-  text: Logics and decision procedures that let ordinary programmers prove things about real code.
+  name: Program logic and automated reasoning
+  text: We make automated proof predictable, so developers can prove properties of the code they actually write.
   figure: historia23.webp
   figureAlt: An inductive invariant proving that an Android app cannot crash
-- id: distributed
-  name: Correct distributed systems
-  text: Replicated data and protocols whose consistency and privacy can be verified.
+- id: secure
+  name: Secure and distributed systems
+  text: We verify replicated data stores and security protocols, and formally model how software crashes and gets exploited.
   figure: pldi22.webp
   figureAlt: Replicas exchanging and merging concurrent updates
 - id: ai
   name: Trustworthy AI and control
-  text: Guarantees for neural networks, learned controllers, and cyber-physical systems.
+  text: We verify neural networks, learn models of physical systems, and design controllers that keep those systems safe.
   figure: sas26.webp
   figureAlt: Abstract regions passing through the layers of a neural network

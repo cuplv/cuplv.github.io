@@ -13,7 +13,7 @@ export function checkPaper({ fileSlug, data }) {
   if (!data.title) fail("needs a title");
   if (!Array.isArray(data.authors) || !data.authors.length) fail("needs a list of authors");
   if (!data.venues[data.venue]) fail(`venue "${data.venue}" is not in _data/venues.yaml`);
-  if (!data.themes.some((t) => t.id === data.theme)) fail(`theme "${data.theme}" is not in _data/themes.yaml`);
+  if (data.theme && !data.themes.some((t) => t.id === data.theme)) fail(`theme "${data.theme}" is not in _data/themes.yaml`);
   if (data.figure && !fs.existsSync(`assets/figures/${data.figure}`)) fail(`assets/figures/${data.figure} does not exist`);
   if (data.figure && !data.figureAlt) fail("needs a figureAlt describing the figure");
 }
@@ -40,13 +40,27 @@ export function bibtex(data, slug) {
   return `@${v.journal ? "article" : "inproceedings"}{${slug},\n${body.join("\n")}\n}`;
 }
 
+// [[2026, [items]], [2025, [items]], ...], keeping the order the items came in.
+export const byYear = (items, venues) => [...Map.groupBy(items, (x) =>
+  venues ? String(venues[x.data.venue].date).slice(0, 4) : new Date(x.date).toISOString().slice(0, 4))];
+
+// Announced papers and the entries of _data/news.yaml as one list, newest first.
+export const withNews = (papers, news) =>
+  [...papers.filter((p) => p.data.announced).map((p) => ({ date: p.data.announced, paper: p })), ...news]
+    .sort((a, b) => new Date(b.date) - new Date(a.date));
+
 export default function (eleventyConfig) {
   eleventyConfig.addDataExtension("yaml", (text) => yaml.load(text));
   eleventyConfig.addPlugin(syntaxHighlight);
   eleventyConfig.amendLibrary("md", (md) => md.use(katex.default ?? katex));
 
+  // The footer's "Last updated": the day the site was built, in Boulder.
+  eleventyConfig.addGlobalData("updated", () =>
+    new Date().toLocaleDateString("en-US", { dateStyle: "long", timeZone: "America/Denver" }));
+
   eleventyConfig.addPassthroughCopy("assets");
   eleventyConfig.addPassthroughCopy({
+    "assets/logo/favicon.ico": "favicon.ico",
     "node_modules/katex/dist/katex.min.css": "assets/katex/katex.min.css",
     "node_modules/katex/dist/fonts/*.woff2": "assets/katex/fonts",
   });
@@ -62,14 +76,20 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("shortAuthors", shortAuthors);
   eleventyConfig.addFilter("bibtex", bibtex);
   eleventyConfig.addFilter("withTheme", (papers, id) => papers.filter((p) => p.data.theme === id));
-  eleventyConfig.addFilter("announced", (papers) => papers.filter((p) => p.data.announced));
+  eleventyConfig.addFilter("announced", (papers) =>
+    papers.filter((p) => p.data.announced).sort((a, b) => new Date(b.data.announced) - new Date(a.data.announced)));
+  eleventyConfig.addFilter("members", (authors, people) => authors.map((name) => people.find((p) => p.name === name)).filter(Boolean));
+  eleventyConfig.addFilter("names", (people) => people.map((p) => p.name));
   eleventyConfig.addFilter("inGroup", (people, group) => people.filter((p) => p.group === group));
-  eleventyConfig.addFilter("initials", (name) => name.split(" ").filter((w) => !w.endsWith(".")).map((w) => w[0]).slice(0, 3).join(""));
-  eleventyConfig.addFilter("authorLinks", (authors, people) =>
+  eleventyConfig.addFilter("authorLinks", (authors, people, others = []) =>
     authors.map((name) => {
-      const url = people.find((p) => p.name === name)?.url;
+      const url = [...people, ...others].find((p) => p.name === name)?.url;
       return url ? `<a href="${escape(url)}">${escape(name)}</a>` : escape(name);
     }).join(", "));
+  eleventyConfig.addFilter("onHome", (news) => news.filter((n) => n.home));
+  eleventyConfig.addFilter("byYear", byYear);
+  eleventyConfig.addFilter("withNews", withNews);
+  eleventyConfig.addFilter("markdown", (text) => markdownIt({ html: true }).render(text));
   eleventyConfig.addFilter("monthYear", (date) =>
     new Date(date).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" }));
   eleventyConfig.addFilter("isoDay", (date) => new Date(date).toISOString().slice(0, 10));

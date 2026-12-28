@@ -1,10 +1,31 @@
 # One entry per venue and year. "journal" makes the BibTeX entry an @article.
+popl27:
+  short: POPL 2027
+  name: ACM SIGPLAN Symposium on Principles of Programming Languages
+  journal: Proceedings of the ACM on Programming Languages
+  volume: 11
+  number: POPL
+  date: 2027-01
+  location: Mexico City, Mexico
+  url: https://popl27.sigplan.org/
+cdc26:
+  short: CDC 2026
+  name: IEEE Conference on Decision and Control
+  date: 2026-12
+  location: Honolulu, Hawaii, USA
+  url: https://cdc2026.ieeecss.org/
 sas26:
   short: SAS 2026
   name: International Static Analysis Symposium
   date: 2026-10
   location: Oakland, California, USA
   url: https://conf.researchr.org/home/splash-issta-2026/sas-2026
+fmcad26:
+  short: FMCAD 2026
+  name: International Conference on Formal Methods in Computer-Aided Design
+  date: 2026-09
+  location: Graz, Austria
+  url: https://fmcad.forsyte.at/FMCAD26/
 perr26:
   short: PERR 2026
   name: Workshop on Program Equivalence and Relational Reasoning
@@ -32,12 +53,30 @@ pepm26:
   date: 2026-01
   location: Rennes, France
   url: https://popl26.sigplan.org/home/pepm-2026
+usenixsecurity25:
+  short: USENIX Security 2025
+  name: USENIX Security Symposium
+  date: 2025-08
+  location: Seattle, Washington, USA
+  url: https://www.usenix.org/conference/usenixsecurity25
 ecoop25:
   short: ECOOP 2025
   name: European Conference on Object-Oriented Programming
   date: 2025-07
   location: Bergen, Norway
   url: https://2025.ecoop.org/
+neus25:
+  short: NeuS 2025
+  name: International Conference on Neuro-symbolic Systems
+  date: 2025-05
+  location: Philadelphia, Pennsylvania, USA
+  url: https://neus-2025.github.io/
+hscc25:
+  short: HSCC 2025
+  name: "International Conference on Hybrid Systems: Computation and Control"
+  date: 2025-05
+  location: Irvine, California, USA
+  url: https://hscc.acm.org/2025/
 oopsla25r1:
   short: OOPSLA 2025
   name: Object-Oriented Programming, Systems, Languages and Applications
@@ -79,3 +118,437 @@ cav20:
   name: International Conference on Computer Aided Verification
   date: 2020-07
   location: Virtual
+sas23:
+  short: SAS 2023
+  name: International Static Analysis Symposium
+  date: 2023-10
+  location: Cascais, Portugal
+  url: https://conf.researchr.org/home/sas-2023
+sas21:
+  short: SAS 2021
+  name: International Static Analysis Symposium
+  date: 2021-10
+  location: Chicago, Illinois, USA
+  url: https://conf.researchr.org/home/sas-2021
+pldi21:
+  short: PLDI 2021
+  name: ACM SIGPLAN Conference on Programming Language Design and Implementation
+  date: 2021-06
+  location: Virtual
+  url: https://conf.researchr.org/home/pldi-2021
+fntpl20:
+  short: FnTPL 2020
+  name: Foundations and Trends in Programming Languages
+  journal: Foundations and Trends in Programming Languages
+  volume: 6
+  number: 1-2
+  date: 2020-10
+oopsla19:
+  short: OOPSLA 2019
+  name: ACM SIGPLAN Conference on Object Oriented Programming Systems Languages and Applications
+  journal: Proceedings of the ACM on Programming Languages
+  volume: 3
+  number: OOPSLA
+  date: 2019-10
+  location: Athens, Greece
+  url: http://2019.splashcon.org/
+rv19:
+  short: RV 2019
+  name: International Conference on Runtime Verification
+  date: 2019-10
+  location: Porto, Portugal
+  url: https://www.react.uni-saarland.de/rv2019/
+icfp19:
+  short: ICFP 2019
+  name: ACM SIGPLAN International Conference on Functional Programming
+  date: 2019-08
+  location: Berlin, Germany
+  url: https://icfp19.sigplan.org/
+cav19:
+  short: CAV 2019
+  name: International Conference on Computer Aided Verification
+  date: 2019-07
+  location: New York City, New York, USA
+ecoop19:
+  short: ECOOP 2019
+  name: European Conference on Object-Oriented Programming
+  date: 2019-07
+  location: London, UK
+  url: https://2019.ecoop.org/
+vmcai19:
+  short: VMCAI 2019
+  name: International Conference on Verification, Model Checking, and Abstract Interpretation
+  date: 2019-01
+  location: Cascais, Portugal
+  url: https://popl19.sigplan.org/track/VMCAI-2019
+ase18:
+  short: ASE 2018
+  name: IEEE/ACM International Conference on Automated Software Engineering
+  date: 2018-09
+  location: Montpellier, France
+  url: http://www.ase2018.com/
+cmsb18:
+  short: CMSB 2018
+  name: International Conference on Computational Methods in Systems Biology
+  date: 2018-09
+  location: Brno, Czech Republic
+  url: https://cmsb2018.fi.muni.cz/
+hscc18:
+  short: HSCC 2018
+  name: "International Conference on Hybrid Systems: Computation and Control"
+  date: 2018-04
+  location: Porto, Portugal
+  url: https://www.hscc2018.deib.polimi.it/
+iccps18:
+  short: ICCPS 2018
+  name: International Conference on Cyber-Physical Systems
+  date: 2018-04
+  location: Porto, Portugal
+  url: http://iccps.acm.org/2018/
+saner18:
+  short: SANER 2018
+  name: International Conference on Software Analysis, Evolution and Reengineering
+  date: 2018-03
+  location: Campobasso, Italy
+  url: http://saner.unimol.it/
+icse18:
+  short: ICSE 2018
+  name: International Conference on Software Engineering
+  date: 2018-05
+  location: Gothenburg, Sweden
+  url: https://www.icse2018.org/
+aaai18:
+  short: AAAI 2018
+  name: AAAI Conference on Artificial Intelligence
+  date: 2018-02
+  location: New Orleans, Louisiana, USA
+  url: https://aaai.org/Conferences/AAAI-18/
+onward17:
+  short: Onward! 2017
+  name: ACM Symposium on New Ideas, New Paradigms, and Reflections on Programming and Software
+  date: 2017-10
+  location: Vancouver, British Columbia, Canada
+  url: https://conf.researchr.org/home/onward-2017
+emsoft17:
+  short: EMSOFT 2017
+  name: ACM SIGBED International Conference on Embedded Software
+  date: 2017-10
+  location: Torino, Italy
+  url: http://emsoft.org/
+rss17:
+  short: RSS 2017
+  name: "Robotics: Science and Systems"
+  date: 2017-06
+  location: Cambridge, Massachusetts, USA
+  url: http://rss2017.lids.mit.edu/
+tacas17:
+  short: TACAS 2017
+  name: International Conference on Tools and Algorithms for the Construction and Analysis of Systems
+  date: 2017-04
+  location: Uppsala, Sweden
+popl17:
+  short: POPL 2017
+  name: ACM SIGACT-SIGPLAN Symposium on Principles of Programming Languages
+  date: 2017-01
+  location: Paris, France
+  url: http://conf.researchr.org/home/POPL-2017
+gpce16:
+  short: GPCE 2016
+  name: ACM SIGPLAN International Conference on Generative Programming and Component Engineering
+  date: 2016-10
+  location: Amsterdam, The Netherlands
+  url: http://conf.researchr.org/home/gpce-2016
+emsoft16:
+  short: EMSOFT 2016
+  name: ACM SIGBED International Conference on Embedded Software
+  date: 2016-10
+  location: Pittsburgh, Pennsylvania, USA
+  url: http://emsoft.org/
+sas16:
+  short: SAS 2016
+  name: International Static Analysis Symposium
+  date: 2016-09
+  location: Edinburgh, UK
+  url: http://staticanalysis.org/sas2016/
+cav16:
+  short: CAV 2016
+  name: International Conference on Computer Aided Verification
+  date: 2016-07
+  location: Toronto, Ontario, Canada
+pldi16:
+  short: PLDI 2016
+  name: ACM SIGPLAN Conference on Programming Language Design and Implementation
+  date: 2016-06
+  location: Santa Barbara, California, USA
+  url: http://conf.researchr.org/home/pldi-2016/
+hscc16:
+  short: HSCC 2016
+  name: "International Conference on Hybrid Systems: Computation and Control"
+  date: 2016-04
+  location: Vienna, Austria
+  url: http://www.cs.ox.ac.uk/conferences/hscc2016/
+tacas16:
+  short: TACAS 2016
+  name: International Conference on Tools and Algorithms for the Construction and Analysis of Systems
+  date: 2016-04
+  location: Eindhoven, The Netherlands
+  url: http://www.etaps.org/2016/tacas/
+lpar15:
+  short: LPAR 2015
+  name: International Conference on Logic for Programming, Artificial Intelligence and Reasoning
+  date: 2015-11
+  location: Suva, Fiji
+  url: http://www.lpar-20.org/
+oopsla15:
+  short: OOPSLA 2015
+  name: ACM SIGPLAN Conference on Object Oriented Programming Systems Languages and Applications
+  date: 2015-10
+  location: Pittsburgh, Pennsylvania, USA
+  url: http://2015.splashcon.org/
+sas15:
+  short: SAS 2015
+  name: International Static Analysis Symposium
+  date: 2015-09
+  location: Saint-Malo, France
+  url: http://sas2015.inria.fr/
+cav15:
+  short: CAV 2015
+  name: International Conference on Computer Aided Verification
+  date: 2015-07
+  location: San Francisco, California, USA
+soap15:
+  short: SOAP 2015
+  name: ACM SIGPLAN Workshop on State of the Art in Program Analysis
+  date: 2015-06
+  location: Portland, Oregon, USA
+  url: http://www.sable.mcgill.ca/soap/
+array15:
+  short: ARRAY 2015
+  name: ACM SIGPLAN Workshop on Libraries, Languages and Compilers for Array Programming
+  date: 2015-06
+  location: Portland, Oregon, USA
+  url: http://www.sable.mcgill.ca/array/
+pldi15:
+  short: PLDI 2015
+  name: ACM SIGPLAN Conference on Programming Language Design and Implementation
+  date: 2015-06
+  location: Portland, Oregon, USA
+  url: http://conf.researchr.org/home/pldi2015/
+esop15:
+  short: ESOP 2015
+  name: European Symposium on Programming
+  date: 2015-04
+  location: London, United Kingdom
+  url: http://conf.researchr.org/home/esop-2015
+cacm15:
+  short: CACM 2015
+  name: Communications of the ACM
+  journal: Communications of the ACM
+  volume: 58
+  number: 2
+  date: 2015-02
+emsoft14:
+  short: EMSOFT 2014
+  name: ACM SIGBED International Conference on Embedded Software
+  date: 2014-10
+  location: New Delhi, India
+  url: http://emsoft.org/
+isola14:
+  short: ISOLA 2014
+  name: International Symposium on Leveraging Applications of Formal Methods, Verification and Validation
+  date: 2014-10
+  location: Imperial, Corfu, Greece
+  url: http://www.cs.uni-potsdam.de/isola/isola2014/
+sas14:
+  short: SAS 2014
+  name: International Static Analysis Symposium
+  date: 2014-09
+  location: Munich, Germany
+  url: http://cs.uni-muenster.de/sev/sas14/
+cav14:
+  short: CAV 2014
+  name: International Conference on Computer Aided Verification
+  date: 2014-07
+  location: Vienna, Austria
+  url: http://cavconference.org/
+pldi14:
+  short: PLDI 2014
+  name: ACM SIGPLAN Conference on Programming Language Design and Implementation
+  date: 2014-06
+  location: Edinburgh, UK
+  url: http://conferences.inf.ed.ac.uk/pldi2014/
+chi-ea14:
+  short: CHI-EA 2014
+  name: Extended Abstracts at ACM SIGCHI Conference on Human Factors in Computing Systems
+  date: 2014-04
+  location: Toronto, Ontario, Canada
+  url: http://chi2014.acm.org/
+popl14:
+  short: POPL 2014
+  name: ACM SIGACT-SIGPLAN Symposium on Principles of Programming Languages
+  date: 2014-01
+  location: San Diego, California, USA
+  url: http://popl.mpi-sws.org/2014/
+vmcai14:
+  short: VMCAI 2014
+  name: International Conference on Verification, Model Checking, and Abstract Interpretation
+  date: 2014-01
+  location: San Diego, California, USA
+  url: http://vmcai2014.di.ens.fr/
+sairp13:
+  short: SAIRP 2013
+  name: "Semantics, Abstract Interpretation, and Reasoning about Programs: Essays Dedicated to David A. Schmidt on the Occasion of his Sixtieth Birthday"
+  date: 2013-09
+  location: Manhattan, Kansas, USA
+cav13:
+  short: CAV 2013
+  name: International Conference on Computer Aided Verification
+  date: 2013-07
+  location: Saint Petersburg, Russia
+  url: http://cav2013.forsyte.at/
+ecoop13:
+  short: ECOOP 2013
+  name: European Conference on Object-Oriented Programming
+  date: 2013-07
+  location: Montpellier, France
+  url: http://www.lirmm.fr/ecoop13/
+lics13:
+  short: LICS 2013
+  name: IEEE Symposium on Logic in Computer Science
+  date: 2013-06
+  location: New Orleans, Louisiana, USA
+pldi13:
+  short: PLDI 2013
+  name: ACM SIGPLAN Conference on Programming Language Design and Implementation
+  date: 2013-06
+  location: Seattle, Washington, USA
+  url: http://pldi2013.ucombinator.org/
+icse-nier13:
+  short: ICSE-NIER 2013
+  name: New and Emerging Results Track at ICSE
+  date: 2013-05
+  location: San Francisco, California, USA
+  url: http://2013.icse-conferences.org/content/new-ideas-and-emerging-results-nier
+sttt14:
+  short: STTT 2014
+  name: International Journal on Software Tools for Technology Transfer
+  journal: International Journal on Software Tools for Technology Transfer
+  volume: 16
+  number: 2
+  date: "2014"
+popl13:
+  short: POPL 2013
+  name: ACM SIGACT-SIGPLAN Symposium on Principles of Programming Languages
+  date: 2013-01
+  location: Rome, Italy
+  url: http://popl.mpi-sws.org/2013/
+vmcai13:
+  short: VMCAI 2013
+  name: International Conference on Verification, Model Checking, and Abstract Interpretation
+  date: 2013-01
+  location: Rome, Italy
+  url: http://vmcai13.di.univr.it/
+sas12:
+  short: SAS 2012
+  name: International Static Analysis Symposium
+  date: 2012-09
+  location: Deauville, France
+issta12:
+  short: ISSTA 2012
+  name: International Symposium on Software Testing and Analysis
+  date: 2012-07
+  location: Minneapolis, Minnesota, USA
+  url: http://crisys.cs.umn.edu/issta2012/
+cav12:
+  short: CAV 2012
+  name: International Conference on Computer Aided Verification
+  date: 2012-07
+  location: Berkeley, California, USA
+  url: http://cav12.cs.illinois.edu/
+tacas12:
+  short: TACAS 2012
+  name: International Conference on Tools and Algorithms for the Construction and Analysis of Systems
+  date: 2012-03
+  location: Tallinn, Estonia
+  url: http://www.etaps.org/2012/tacas/
+fmcad11:
+  short: FMCAD 2011
+  name: International Conference on Formal Methods in Computer Aided Design
+  date: 2011-10
+  location: Austin, Texas, USA
+sas11:
+  short: SAS 2011
+  name: International Static Analysis Symposium
+  date: 2011-09
+  location: Venice, Italy
+cav11:
+  short: CAV 2011
+  name: International Conference on Computer Aided Verification
+  date: 2011-07
+  location: Snowbird, Utah, USA
+  url: http://www.cs.utah.edu/events/conferences/cav2011/
+hscc11:
+  short: HSCC 2011
+  name: "International Conference on Hybrid Systems: Computation and Control"
+  date: 2011-04
+  location: Chicago, Illinois, USA
+  url: http://hscc2011.cs.sunysb.edu/
+tacas11:
+  short: TACAS 2011
+  name: International Conference on Tools and Algorithms for the Construction and Analysis of Systems
+  date: 2011-03
+  location: Saarbrücken, Germany
+esop11:
+  short: ESOP 2011
+  name: European Symposium on Programming
+  date: 2011-03
+  location: Saarbrücken, Germany
+popl11:
+  short: POPL 2011
+  name: ACM SIGACT-SIGPLAN Symposium on Principles of Programming Languages
+  date: 2011-01
+  location: Austin, Texas, USA
+vmcai11:
+  short: VMCAI 2011
+  name: International Conference on Verification, Model Checking, and Abstract Interpretation
+  date: 2011-01
+  location: Austin, Texas, USA
+pldi10:
+  short: PLDI 2010
+  name: ACM SIGPLAN Conference on Programming Language Design and Implementation
+  date: 2010-06
+  location: Toronto, Ontario, Canada
+popl10:
+  short: POPL 2010
+  name: ACM SIGACT-SIGPLAN Symposium on Principles of Programming Languages
+  date: 2010-01
+  location: Madrid, Spain
+gpce10:
+  short: GPCE 2010
+  name: ACM SIGPLAN International Conference on Generative Programming and Component Engineering
+  date: 2010-10
+  location: Eindhoven, The Netherlands
+  url: http://www.program-transformation.org/GPCE10/
+cgo10:
+  short: CGO 2010
+  name: International Symposium on Code Generation and Optimization
+  date: 2010-04
+  location: Toronto, Ontario, Canada
+  url: http://www.cgo.org/cgo2010/
+esop10:
+  short: ESOP 2010
+  name: European Symposium on Programming
+  date: 2010-03
+  location: Paphos, Cyprus
+  url: http://research.microsoft.com/en-us/um/people/adg/esop2010/
+pldi-fit09:
+  short: PLDI-FIT 2009
+  name: Fun Ideas and Thoughts at ACM SIGPLAN Conference on Programming Language Design and Implementation
+  date: 2009-06
+  location: Dublin, Ireland
+sc09:
+  short: SC 2009
+  name: International Conference on High Performance Computing Networking, Storage and Analysis
+  date: 2009-11
+  location: Portland, Oregon, USA
+  url: http://sc09.supercomputing.org/
