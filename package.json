@@ -1,0 +1,17 @@
+{
+  "name": "cuplv-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.2.0",
+    "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.2",
+    "js-yaml": "^4.3.3",
+    "markdown-it": "^14.4.1",
+    "markdown-it-katex": "npm:@vscode/markdown-it-katex@^1.1.2"
+  }
+}

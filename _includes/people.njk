@@ -1,0 +1,21 @@
+{#- Faces by group. Set "groups" before including; a group with nobody in it is skipped. #}
+  <div class="groups">
+  {%- for group in groups %}
+  {%- set members = people | inGroup(group) %}
+  {%- if members.length %}
+  <div class="group">
+    <h3>{{ group | replace(" alumni", "") }}</h3>
+    <ul class="faces">
+      {%- for p in members %}
+      <li>
+        {%- if p.url %}<a href="{{ p.url }}">{% else %}<div>{% endif %}
+          {%- if p.photo %}<img src="assets/people/{{ p.photo }}" alt="" loading="lazy">{% else %}<img src="assets/people/lambda.svg" alt="">{% endif %}
+          <span>{{ p.name }}</span>
+        {%- if p.url %}</a>{% else %}</div>{% endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+  {%- endif %}
+  {%- endfor %}
+  </div>

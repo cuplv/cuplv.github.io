@@ -1,0 +1,311 @@
+# Everyone on the site. "url" and "photo" are optional; no photo shows a lambda.
+# Each group shows in this file's order: by last name.
+- name: Bor-Yuh Evan Chang
+  group: Faculty
+  url: https://home.cs.colorado.edu/~bec/
+  photo: chang.webp
+- name: Danny Dig
+  group: Faculty
+  url: https://danny.cs.colorado.edu/
+  photo: dig.webp
+- name: Dirk Grunwald
+  group: Faculty
+  photo: grunwald.webp
+- name: Gowtham Kaki
+  group: Faculty
+  url: https://gowthamk.github.io/
+  photo: kaki.webp
+- name: Sriram Sankaranarayanan
+  group: Faculty
+  url: https://home.cs.colorado.edu/~srirams/
+  photo: sankaranarayanan.webp
+- name: Fabio Somenzi
+  group: Faculty
+  url: https://www.colorado.edu/faculty/somenzi/
+  photo: somenzi.webp
+- name: Ashutosh Trivedi
+  group: Faculty
+  url: https://home.cs.colorado.edu/~astr3586/
+  photo: ashutosh.webp
+- name: Majid Zamani
+  group: Faculty
+  url: https://sites.google.com/site/zamani1362/home
+  photo: mzamani.webp
+- name: Dakota Bryan
+  group: PhD students
+  url: https://www.dakota.quest/
+  photo: bryan.webp
+- name: Christian Fontenot
+  group: PhD students
+  url: https://chfont.github.io
+  photo: cfontenot.webp
+- name: Kunha Kim
+  group: PhD students
+  photo: kim.webp
+- name: Kirby Linvill
+  group: PhD students
+  url: https://kirby.linvill.net
+  photo: klinvill.webp
+- name: Cade Lueker
+  group: PhD students
+  url: https://cademichael.github.io/
+  photo: lueker.webp
+- name: Chandra Kanth Nagesh
+  group: PhD students
+  url: https://ck090.github.io/
+  photo: cknagesh.webp
+- name: Manasvi Parikh
+  group: PhD students
+- name: John Rizkalla
+  group: PhD students
+  url: https://johnrizkalla.com
+  photo: rizkalla.webp
+- name: Rameez Wajid
+  group: PhD students
+  url: https://rameezw.github.io/
+  photo: rwajid.webp
+- name: Daphna Raz
+  group: Postdocs
+  photo: raz.webp
+- name: Andrew Fox
+  group: Undergraduates
+  photo: AFox.webp
+- name: Sydney Keenan
+  group: Undergraduates
+- name: Pavol Černý
+  group: Faculty alumni
+  photo: cernyp.webp
+- name: Amer Diwan
+  group: Faculty alumni
+  photo: diwan.webp
+- name: Matthew A. Hammer
+  group: Faculty alumni
+  url: http://matthewhammer.org
+  photo: hammer.webp
+- name: Ben Shapiro
+  group: Faculty alumni
+  url: http://benshapi.ro/
+- name: Jeremy G. Siek
+  group: Faculty alumni
+  photo: siek.webp
+- name: Edmund S.L. Lam
+  group: Scientist alumni
+  photo: elam.webp
+- name: Mohamed Amin Ben Sassi
+  group: Postdoc alumni
+  photo: abensassi.webp
+- name: Xin Chen
+  group: Postdoc alumni
+  url: https://www.cs.colorado.edu/~xich8622/
+  photo: xinchen.webp
+- name: Sergio Mover
+  group: Postdoc alumni
+  url: http://www.sergiomover.eu/
+  photo: smover.webp
+- name: Vishnu Murali
+  group: Postdoc alumni
+  url: https://www.hyconsys.com/members/vmurali/
+  photo: murali.webp
+- name: Yuen-Lam Voronin
+  group: Postdoc alumni
+  photo: yvoronin.webp
+- name: Geoffrey Belter
+  group: PhD alumni
+- name: Sam Blackshear
+  group: PhD alumni
+  photo: blackshear.webp
+- name: Aleksandar Chakarov
+  group: PhD alumni
+  url: http://plv.colorado.edu/chakarov.html
+  photo: chakarov.webp
+- name: Chou Yi
+  group: PhD alumni
+  photo: ychou.webp
+- name: Devin Coughlin
+  group: PhD alumni
+  photo: coughlin.webp
+- name: Arlen Cox
+  group: PhD alumni
+  photo: cox.webp
+- name: Taylor Dohmen
+  group: PhD alumni
+- name: Michael Dooley
+  group: PhD alumni
+  photo: mdooley.webp
+- name: Souradeep Dutta
+  group: PhD alumni
+  url: https://sites.google.com/site/duttasouradeep39/
+  photo: sdutta.webp
+- name: Justin E. Gottschlich
+  group: PhD alumni
+- name: Ian Karlin
+  group: PhD alumni
+  photo: karlin.webp
+- name: John Komp
+  group: PhD alumni
+- name: Taisa Kushner
+  group: PhD alumni
+  photo: tkushner.webp
+- name: Nicholas V. Lewchenko
+  group: PhD alumni
+  url: https://www.octalsrc.org/research
+  photo: nlewchenko.webp
+- name: Tianhan Lu
+  group: PhD alumni
+  photo: tlu.webp
+- name: Jedidiah McClurg
+  group: PhD alumni
+  url: http://www.jrmcclurg.com/
+  photo: mcclurg.webp
+- name: Shawn Meier
+  group: PhD alumni
+  url: http://plv.colorado.edu/shawn/
+  photo: meier.webp
+- name: Weiyu Miao
+  group: PhD alumni
+  photo: miao.webp
+- name: Todd Mytkowicz
+  group: PhD alumni
+  url: https://conf.researchr.org/profile/conf/toddmytkowicz
+  photo: toddm.webp
+- name: Monal Narasimhamurthy
+  group: PhD alumni
+  photo: mnarasimhamurthy.webp
+- name: Thomas Nelson
+  group: PhD alumni
+  photo: nelson.webp
+- name: Saeid Tizpaz Niari
+  group: PhD alumni
+  photo: sniari.webp
+- name: Mateo Perez
+  group: PhD alumni
+- name: Prasanth Prahladan
+  group: PhD alumni
+  photo: prahladan.webp
+- name: Hadi Ravanbakhsh
+  group: PhD alumni
+  photo: hravanbakhsh.webp
+- name: Christoph Reichenbach
+  group: PhD alumni
+  photo: creichen.webp
+- name: Benno Stein
+  group: PhD alumni
+  url: http://plv.colorado.edu/benno
+  photo: stein.webp
+- name: Hansol Yoon
+  group: PhD alumni
+  url: https://hansolyoon.github.io/
+  photo: hyoon.webp
+- name: Yan Zhang
+  group: PhD alumni
+  photo: yanzhang.webp
+- name: Aditya Zutshi
+  group: PhD alumni
+  photo: adityaz.webp
+- name: Ross Holland
+  group: BS+MS alumni
+  photo: rholland.webp
+- name: Kyle Howell
+  group: BS+MS alumni
+  photo: khowell.webp
+- name: Kira Quan
+  group: BS+MS alumni
+  photo: quan.webp
+- name: Erik Silkensen
+  group: BS+MS alumni
+  photo: silkensen.webp
+- name: Neelam Agrawal
+  group: MS alumni
+- name: Huck Bennett
+  group: MS alumni
+  photo: bennett.webp
+- name: Shashank Bharadwaj
+  group: MS alumni
+  photo: bharadwaj.webp
+- name: Ram Das Diwakaran
+  group: MS alumni
+  photo: rdiwakaran.webp
+- name: Dimitrios Economou
+  group: MS alumni
+  photo: deconomou.webp
+- name: Andrew Guttman
+  group: MS alumni
+  photo: aguttman.webp
+- name: Nilesh Jagnik
+  group: MS alumni
+  photo: njagnik.webp
+- name: Suhas Akshar Kumar
+  group: MS alumni
+- name: Aniket Kumar Lata
+  group: MS alumni
+  photo: aniket.webp
+- name: Chih-Wei Lin
+  group: MS alumni
+  photo: clin.webp
+- name: Aniruddha Phatak
+  group: MS alumni
+- name: Athithyaa Panchapakesan Rajeswari
+  group: MS alumni
+  photo: arajeswari.webp
+- name: Santhanakrishnan Ramani
+  group: MS alumni
+- name: Nagarajan Shanmuganathan
+  group: MS alumni
+- name: Vaibhav Singh
+  group: MS alumni
+  photo: vsingh.webp
+- name: Krishna Chaitanya Sripada
+  group: MS alumni
+  photo: ksripada.webp
+- name: Yi-Fan Tsai
+  group: MS alumni
+  photo: tsai.webp
+- name: Jonathan Turner
+  group: MS alumni
+  photo: turner.webp
+- name: Anna Villani
+  group: MS alumni
+  photo: avillani.webp
+- name: Alex Beal
+  group: BS/BA alumni
+  photo: beal.webp
+- name: Parker Evans
+  group: BS/BA alumni
+- name: Dakota Fisher
+  group: BS/BA alumni
+- name: Akash Gaonkar
+  group: BS/BA alumni
+- name: Paul Givens
+  group: BS/BA alumni
+  photo: givens.webp
+- name: Nathan Lapinksi
+  group: BS/BA alumni
+- name: Jay Lecavlier
+  group: BS/BA alumni
+- name: Emily Millican
+  group: BS/BA alumni
+- name: Alexandra Okeson
+  group: BS/BA alumni
+- name: Rhys Braginton Pettee Olsen
+  group: BS/BA alumni
+  photo: rolsen.webp
+- name: Chance Roberts
+  group: BS/BA alumni
+- name: Evan Roncevich
+  group: BS/BA alumni
+  photo: eroncevich.webp
+- name: Max Russek
+  group: BS/BA alumni
+- name: Nicholas Vanderweit
+  group: BS/BA alumni
+  photo: vanderweit.webp
+- name: Peilun Zhang
+  group: BS/BA alumni
+  url: http://peilun.org
+  photo: pzhang.webp
+- name: Pierre Roux
+  group: Visiting scholar alumni
+  url: http://perso.ens-lyon.fr/pierre.roux/
+  photo: proux.webp
+- name: Théotime Grohens
+  group: Graduate intern alumni

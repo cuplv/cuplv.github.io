@@ -1,0 +1,42 @@
+---
+title: News
+layout: base.njk
+permalink: news.html
+---
+{%- set years = collections.papers | withNews(news) | byYear -%}
+<article class="page-body">
+  <h1>News</h1>
+  <p class="jump">{% for year, items in years %}<a target="_self" href="#y{{ year }}">{{ year }}</a> {% endfor %}</p>
+  {%- for year, items in years %}
+  <section id="y{{ year }}">
+    <h2>{{ year }}</h2>
+    <ol class="list dated">
+      {%- for n in items %}
+      <li{% if n.id %} id="{{ n.id }}"{% endif %}>
+        <time datetime="{{ n.date | isoDay }}">{{ n.date | monthYear }}</time>
+        <div class="prose">
+        {%- if n.paper %}
+        {%- set v = venues[n.paper.data.venue] %}
+          <p><a href="papers/{{ n.paper.fileSlug }}.html">{{ n.paper.data.title }}</a> by {{ n.paper.data.authors | authorLinks(people, collaborators) | safe }}. Accepted to {% if v.url %}<a href="{{ v.url }}">{{ v.short }}</a>{% else %}{{ v.short }}{% endif %}.</p>
+        {%- else %}
+          {%- if n.detail %}{{ n.detail | markdown | safe }}{% elif not n.talk %}<p>{{ n.text | inlineMarkdown | safe }}</p>{% endif %}
+          {%- if n.talk %}
+          {%- set t = n.talk %}
+          <h3>{{ t.title | inlineMarkdown | safe }}</h3>
+          <p>{{ t.speaker | inlineMarkdown | safe }}{% if t.affiliation %}, {{ t.affiliation | inlineMarkdown | safe }}{% endif %}</p>
+          <p>{% if t.when %}{{ t.when }}{% endif %}{% if t.where %}, {{ t.where }}{% endif %}{% if t.host %}. Host: {{ t.host | inlineMarkdown | safe }}{% endif %}</p>
+          {%- if t.abstract or t.bio %}
+          <details><summary>Abstract{% if t.bio %} and speaker bio{% endif %}</summary>
+            {{ t.abstract | markdown | safe if t.abstract }}
+            {{ t.bio | markdown | safe if t.bio }}
+          </details>
+          {%- endif %}
+          {%- endif %}
+        {%- endif %}
+        </div>
+      </li>
+      {%- endfor %}
+    </ol>
+  </section>
+  {%- endfor %}
+</article>

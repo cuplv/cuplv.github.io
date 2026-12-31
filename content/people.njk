@@ -1,0 +1,10 @@
+---
+title: People
+layout: base.njk
+permalink: people.html
+---
+<article class="page-body">
+  <h1>People <a class="more" href="alumni.html">All alumni</a></h1>
+  {%- set groups = ["Faculty", "PhD students", "Postdocs", "MS students", "Undergraduates"] %}
+  {% include "people.njk" %}
+</article>

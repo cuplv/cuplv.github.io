@@ -1,0 +1,21 @@
+---
+title: Projects
+layout: base.njk
+permalink: projects.html
+---
+<article class="page-body">
+  <h1>Projects</h1>
+  {%- for p in projects %}
+  <section class="project" id="{{ p.id }}">
+    <h2><a href="{{ p.url }}">{{ p.name }}</a></h2>
+    {%- if p.icon %}
+    <img class="project-icon" src="assets/projects/{{ p.icon }}" alt="">
+    {%- endif %}
+    <p class="project-title">{{ p.title }}</p>
+    <p>{{ p.text | inlineMarkdown | safe }}</p>
+    <p class="project-authors">{{ p.authors | authorLinks(people, collaborators) | safe }}</p>
+    <p class="project-refs">References:
+      {%- for r in p.papers %} <a href="papers/{{ r.id }}.html">{{ r.venue }}</a>{% if not loop.last %} |{% endif %}{% endfor %}</p>
+  </section>
+  {%- endfor %}
+</article>

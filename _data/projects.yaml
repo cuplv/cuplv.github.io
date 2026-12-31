@@ -1,0 +1,73 @@
+- id: fixr
+  name: Fixr
+  url: https://plv.colorado.edu/projects/fixr/
+  title: Mining and Understanding Bug Fixes for App-Framework Protocol Defects
+  text: Developing program analysis, probabilistic inference, program synthesis, social data mining, and
+    big-data engineering tools to cooperative repair Android framework protocol misuses.
+  authors:
+  - Bor-Yuh Evan Chang
+  - Kenneth M. Anderson
+  - Pavol Černý
+  - Sriram Sankaranarayanan
+  - Tom Yeh
+  - Edmund S.L. Lam
+  - Sergio Mover
+  papers:
+  - id: biggroum-saner18
+    venue: SANER 2018
+  - id: droidstar-icse18
+    venue: ICSE 2018
+  - id: chimpcheck-onward17
+    venue: ONWARD! 2017
+- id: droidel
+  name: Droidel
+  url: https://github.com/cuplv/droidel
+  title: A Framework Model for Static Analysis of Android Applications
+  text: A community-driven modeling of the Android framework for static analysis of Android applications.
+    Droidel seeks to be a general purpose model for static analysis based on minimal explication of dynamism
+    in the Android framework code.
+  authors:
+  - Sam Blackshear
+  - Alexandra Gendreau
+  - Bor-Yuh Evan Chang
+  papers:
+  - id: droidel-soap15
+    venue: SOAP 2015
+- id: quicgraphs
+  name: QUIC Graphs
+  url: https://plv.colorado.edu/projects/quicgraphs/
+  title: Relational Invariant Generation for Containers
+  text: An abstract domain constructor for inferring invariants about sets and set properties of containers.
+  authors:
+  - Arlen Cox
+  - Bor-Yuh Evan Chang
+  - Sriram Sankaranarayanan
+  papers:
+  - id: quicgraphs-ecoop13
+    venue: ECOOP 2013
+- id: thresher
+  name: Thresher
+  url: https://plv.colorado.edu/projects/thresher/
+  title: Precise Refutations for Heap Reachability
+  text: A static analysis tool for Java programs that specializes in checking heap reachability properties
+    and provides automated alarm triage assistance.
+  authors:
+  - Sam Blackshear
+  - Bor-Yuh Evan Chang
+  - Manu Sridharan
+  papers:
+  - id: thresher-pldi13
+    venue: PLDI 2013
+  icon: thresher.webp
+- id: fissile-types
+  name: Fissile Type Analysis
+  url: https://plv.colorado.edu/projects/fissile/
+  title: Modular Checking of Almost-Everywhere Invariants
+  text: A static analysis tool for C and Objective-C that verifies invariants that hold almost everywhere,
+    including the safety of reflective method calls.
+  authors:
+  - Devin Coughlin
+  - Bor-Yuh Evan Chang
+  papers:
+  - id: fissile-popl14
+    venue: POPL 2014
